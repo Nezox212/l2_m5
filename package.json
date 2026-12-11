@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Nezox212/l2_m5",
+  "homepage": "https://nezox212.github.io/l2_m5",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

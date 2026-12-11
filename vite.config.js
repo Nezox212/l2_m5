@@ -5,5 +5,5 @@ export default defineConfig({
   plugins: [
     react(),
   ],
-  base:"l2_m5"
+  base:"/l2_m5/"
 })
