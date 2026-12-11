@@ -1,0 +1,39 @@
+.title {
+    display: grid;
+    width: 75%;
+    margin: 10px auto;
+    height: 25px;
+}
+
+.description {
+    display: grid;
+    width: 75%;
+    margin: auto;
+    height: 100px;
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 75%;
+    margin: 10px auto 0;
+    color: white;
+    cursor: pointer;
+}
+
+.btn {
+    background-color: #000000;
+    color: white;
+    border: white 3px solid;
+    border-radius: 25%;
+    box-shadow: 2px 2px 4px #ffffff;
+    transition: scale 1s ease;
+    cursor: pointer;
+    display: block;
+    margin: 15px 0 0 12.5%;
+}
+
+.btn:hover {
+    scale: 1.2;
+}
