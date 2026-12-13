@@ -17,7 +17,7 @@ const useStoreToDo = create((set, get) => ({
     createPost: () => {
         const { title, description, completed, posts } = get();
 
-        if (!title.trim() || !description.trim()) return;
+        if (!title.trim() ) return;
 
         const nextId = posts.length > 0
             ? Math.max(...posts.map((post) => post.id)) + 1
